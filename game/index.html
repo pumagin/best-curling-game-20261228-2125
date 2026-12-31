@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammer &amp; House — Pebble Ice Curling</title>
+<meta name="description" content="A complete curling game in the browser: draw to the button, guard your shot stone, sweep hard, and mind who holds the hammer.">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="rink" width="1280" height="800"
+    aria-label="Curling sheet seen from above: house, stones of both teams, scoreboard with end, hammer and score"></canvas>
+  <p id="fallback">Hammer &amp; House needs a browser with canvas and JavaScript.
+  Mouse sets the line, Space delivers and sweeps, H opens the rulebook.</p>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
